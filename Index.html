@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌦 NimbusNow </title>
+  <link rel="stylesheet" href="./Index.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1><i class="fas fa-cloud-sun"></i> NimbusNow </h1>
+      <p>Get real-time weather information for any city</p>
+    </header>
+
+    <div class="controls">
+      <div id="unit-toggle">
+        <button id="toggle-btn"><i class="fas fa-exchange-alt"></i> Switch to °F</button>
+      </div>
+      
+      <div id="search-bar">
+        <input type="text" id="city-input" placeholder="Enter city name...">
+        <button id="search-btn"><i class="fas fa-search"></i> Search</button>
+      </div>
+    </div>
+
+    <div id="loader" class="hidden">
+      <div class="spinner"></div>
+      <p>Loading weather data...</p>
+    </div>
+
+    <section class="cities-section">
+      <h2><i class="fas fa-city"></i> Top Tier Cities in India</h2>
+      <div id="default-cities" class="cities-grid"></div>
+    </section>
+
+    <section class="search-results">
+      <h2><i class="fas fa-search-location"></i> Search Results</h2>
+      <div id="weather-container"></div>
+    </section>
+
+    <footer>
+      <p>Weather data provided by OpenWeatherMap</p>
+    </footer>
+  </div>
+
+  <script src="./Script.js"></script>
+</body>
+</html>
